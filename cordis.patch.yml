@@ -1,0 +1,13 @@
+# 上下文哨兵：实时看每个会话的上下文水位，做任务时快超了当场告警
+# 装好后：输入框下方越线才出现一条，设置页里也有一页
+
+- insert:
+    - id: context-watch
+      name: '@local/dsh-context-watch'
+      config:
+        enabled: true
+        warnRatio: 0.75
+        dangerRatio: 0.9
+        sampleMs: 15000
+        showInComposer: true
+        promptHint: true
