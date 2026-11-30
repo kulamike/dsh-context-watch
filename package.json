@@ -1,0 +1,51 @@
+{
+  "name": "dsh-context-watch",
+  "version": "0.2.0",
+  "description": "上下文哨兵：实时盯住每个会话的上下文水位，做任务快超时当场告警",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "docs/*"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "context",
+    "token",
+    "context-window"
+  ],
+  "author": "kulamike",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kulamike/dsh-context-watch.git"
+  },
+  "homepage": "https://github.com/kulamike/dsh-context-watch",
+  "bugs": {
+    "url": "https://github.com/kulamike/dsh-context-watch/issues"
+  }
+}
